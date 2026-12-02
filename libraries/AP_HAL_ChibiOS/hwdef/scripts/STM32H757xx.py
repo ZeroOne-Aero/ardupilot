@@ -1309,8 +1309,13 @@ ADC2_map = {
 
 ADC3_map = {
 	# format is PIN : ADC3_CHAN
+	"PC0"   :   10,
 	"PC3"   :   1,
 	"PF3"	:   5,
 	"PF5"   :   4,
 	"PF4"   :   9,
+	"PH2"   :   13,
+	"PH5"   :   16,
+	"PH3"   :   14,
+	"PH4"   :   15,
 }
