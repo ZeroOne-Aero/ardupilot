@@ -1,2 +1,12 @@
 #pragma once
-//For now this is just a placeholder header, if someone wants functionality please include it here
+#include <stdio.h>          // ChibiOS trimmed stdio.h: provides ::vsnprintf/::snprintf/::printf/::vprintf
+#ifdef __cplusplus
+#include <stdarg.h>
+#include <stddef.h>
+namespace std {
+using ::vsnprintf;
+using ::snprintf;
+using ::vprintf;
+using ::printf;
+}
+#endif

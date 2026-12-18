@@ -288,7 +288,7 @@ private:
     union E1Packet {
         struct {
             FrameId frame_id;           // always 0x1E
-            TrackingSource source : 3;  // see TrackingSource enum above
+            uint8_t source : 3;         // see TrackingSource enum above
             uint8_t unused : 5;         // param1 (unused)
             TrackingCommand cmd;        // see TrackingCommand enum above
             uint8_t param2;             // param2

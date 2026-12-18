@@ -576,7 +576,7 @@ bool AP_Mount_Viewpro::send_tracking_command(TrackingCommand cmd, uint8_t value)
     // Packet creation is done long-hand here to support g++-7.5.0
     E1Packet e1_packet {};
     e1_packet.content.frame_id = FrameId::E1;
-    e1_packet.content.source = tracking_source;
+    e1_packet.content.source = uint8_t(tracking_source);
     e1_packet.content.cmd = cmd;
     e1_packet.content.param2 = value; // normally zero
 
